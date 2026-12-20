@@ -179,6 +179,18 @@ Cada servicio usa su propia llave. Esta es para que tu PC suba y baje código de
    ssh -T git@github.com
    ```
 
+6. Hacer que Git use el SSH de Windows. Git trae su propio `ssh`, que no ve las llaves del ssh-agent, y por eso `git push` puede fallar con `Permission denied (publickey)` aunque el paso 5 funcione. Se ejecuta una sola vez y vale para todos los repositorios:
+
+   ```powershell
+   git config --global core.sshCommand C:/Windows/System32/OpenSSH/ssh.exe
+   ```
+
+   Para deshacerlo:
+
+   ```powershell
+   git config --global --unset core.sshCommand
+   ```
+
 ## Guardar las llaves y sus frases en Bitwarden
 
 Cada llave va en Bitwarden con su frase, porque la frase sola no sirve si se pierde el archivo de la llave privada. Nunca en un .txt, en el repositorio ni en un chat.
