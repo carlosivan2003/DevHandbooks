@@ -8,7 +8,7 @@ Manuales del programador: guías técnicas propias, una carpeta por tema y un ar
 - [Configurar claves SSH](ssh/claves-ssh.md)
 
 ### Servidores
-_(pendiente)_
+- [Despliegue continuo a un servidor Linux con GitHub Actions](servidores/despliegue-continuo-github-actions.md)
 
 ### Dominios y DNS
 _(pendiente)_
